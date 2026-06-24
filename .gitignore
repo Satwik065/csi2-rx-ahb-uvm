@@ -1,0 +1,27 @@
+# Synopsys VCS build outputs
+simv
+simv.daidir/
+csrc/
+*.log
+*.key
+ucli.key
+
+# Waveforms and debug databases
+*.fsdb
+*.fsdb.*
+*.vcd
+*.vpd
+novas.*
+DVEfiles/
+AN.DB/
+
+# Coverage outputs
+*.vdb/
+urgReport/
+cov_work/
+
+# Editor and temporary files
+*.swp
+*.swo
+*~
+.vscode/
